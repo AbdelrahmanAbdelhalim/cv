@@ -1,0 +1,168 @@
+\documentclass[11pt, a4paper]{article}
+\usepackage[left=0.75in, right=0.75in, top=0.6in, bottom=0.6in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{textcomp}
+
+% Colors and Fonts
+\usepackage{color}
+\definecolor{gray}{rgb}{0.25, 0.25, 0.25}
+\usepackage[sfdefault]{roboto}
+
+% Hyperlink setup
+\hypersetup{
+    colorlinks=true,
+    linkcolor=gray,
+    urlcolor=gray,
+}
+
+% Section formatting
+\titleformat{\section}
+  {\color{gray}\scshape\Large\bfseries}
+  {}
+  {0em}
+  {}[\titlerule]
+\titlespacing*{\section}{0pt}{1.5ex}{1ex}
+
+% Personal info command
+\newcommand{\info}[1]{\raisebox{-0.1em}{\textleaf}\hspace{0.4em}#1}
+
+% Job/Project entry command
+\newcommand{\entry}[4]{
+    \noindent\textbf{#1} \hfill \textbf{#2} \\
+    \noindent\textit{#3} \hfill \textit{#4}
+}
+
+\pagestyle{empty}
+\begin{document}
+
+%------------------------------------------------
+%   HEADER
+%------------------------------------------------
+\begin{center}
+    {\Huge\scshape\bfseries Abdelrahman Abdelhalim} \\[0.2cm]
+    \href{mailto:abdelrahmanbahaaeldin@gmail.com}{\info\textcolor{blue}{abdelrahmanbahaaeldin@gmail.com}} \quad
+    \href{https://www.linkedin.com/in/abdelrahman-abdelhalim-682066192/}{\info\textcolor{blue}{Linkedin}} \quad
+    \info{+20 1018724203} \quad
+    \info{+44 7732243209} \\[0.3cm]
+    \textbf{\Large Artificial Intelligence Engineer $|$ Software Engineer}
+\end{center}
+
+\noindent Highly skilled and results-driven Artificial Intelligence Engineer and Software Engineer with a strong foundation in cloud infrastructure, data pipelines, and machine learning. Proven ability to design, implement, and optimize robust systems, from large-scale data platforms integrating with AI and Machine Learning models.
+%------------------------------------------------
+%   EDUCATION
+%------------------------------------------------
+\section{Education}
+\entry{University of Manchester}{Manchester, UK}
+      {\textbf{MSc Advanced Computer Science} (Specialization in Artificial Intelligence)}{Dec 2024}
+\vspace{-0.5em}
+\begin{itemize}[leftmargin=*, label={}]
+    \item Achieved \textbf{Merit (69.7)}
+\end{itemize}
+
+\entry{Swansea University}{Swansea, UK}
+      {\textbf{BSc Computer Science}}{July 2021}
+\vspace{-0.5em}
+\begin{itemize}[leftmargin=*, label={}]
+    \item Achieved \textbf{First Class Honors}
+\end{itemize}
+
+
+%------------------------------------------------
+%   EXPERIENCE
+%------------------------------------------------
+\section{Experience}
+\entry{Selligence}{Cardiff, UK}
+      {Platform Engineer}{Aug 2021 -- Jul 2023}
+\begin{itemize}[leftmargin=*, topsep=0.3ex, itemsep=-0.2em]
+    \item Engineered and maintained the core infrastructure on AWS for a Market Intelligence platform analyzing millions of articles daily to extract critical business insights.
+    \item Designed and implemented robust data pipelines for high-volume data ingress, flow, and processing utilizing \textbf{ECS, S3, Lambda, SQS,} and \textbf{SNS}.
+    \item Leveraged Infrastructure as Code (\textbf{IaC}) with \textbf{Terraform} and containerization with \textbf{Docker} to automate environment provisioning and ensure scalability.
+    \item Established and managed CI/CD pipelines using \textbf{CircleCI} to streamline development and deployment cycles.
+    \item Managed and optimized data storage solutions using \textbf{MongoDB} and \textbf{ElasticSearch}.
+    \item Utilized \textbf{CloudWatch} for comprehensive monitoring and alerting to ensure system reliability and performance.
+\end{itemize}
+
+
+%------------------------------------------------
+%   INTERNSHIPS
+%------------------------------------------------
+\section{Internships}
+\entry{Swansea University}{Swansea, UK}
+      {Student Assistant}{Sep 2021 -- Jan 2022}
+\begin{itemize}[leftmargin=*, topsep=0.3ex, itemsep=-0.2em]
+    \item Served as a Student Assistant for the Computer Science Department, providing academic support to first-year students.
+    \item Assessed and approved student coursework, providing constructive feedback to aid their development.
+    \item Supervised lab sessions focusing on core programming principles and professional ethics in computing.
+\end{itemize}
+
+\entry{NHS Wales}{Swansea, UK}
+      {Machine Learning Intern}{Jul 2020 -- Sep 2020}
+\begin{itemize}[leftmargin=*, topsep=0.3ex, itemsep=-0.2em]
+    \item Selected as one of four students for a competitive internship focused on developing an explainable machine learning model to predict Acute Kidney Injury (AKI).
+    \item Collaborated directly with Dr. James Chess, an NHS nephrologist, to define project scope, methodology, and clinical requirements.
+    \item Secured access to sensitive medical data and established the theoretical framework for the project, which later formed a key part of my undergraduate thesis.
+    \item Operated in a continuous feedback loop with clinical experts to refine the model and ensure its relevance and utility.
+\end{itemize}
+
+%------------------------------------------------
+%   RESEARCH
+%------------------------------------------------
+\section{Research}
+\textbf{Explainable Random Forest Model for the Modelling of Acute Kidney Injury} \hfill \textit{Swansea University}
+\begin{itemize}[leftmargin=*, topsep=0.3ex, itemsep=-0.2em]
+    \item Bachelor's Thesis project analyzing data from over \textbf{60,000 ICU patients}.
+    \item Performed extensive data manipulation and preparation using \textbf{Pandas}.
+    \item Developed a highly customized \textbf{Random Forest} model with \textbf{Scikit-Learn} achieving an accuracy of \textbf{0.81} in predicting AKI from extensive time series patient data recorded in the ICU.
+    \item Created an interactive GUI with \textbf{Dash} to visualize and interpret the model's predictions, enhancing its explainability.
+\end{itemize}
+
+\noindent \textbf{Thompson Sampling in Monte-Carlo Tree Search for the Game of Chess} \hfill \textit{University of Manchester}
+\begin{itemize}[leftmargin=*, topsep=0.3ex, itemsep=-0.2em]
+    \item Master's Thesis project involving the development of an optimized MCTS-based chess engine.
+    \item Implemented and conducted granular experiments to compare \textbf{Thompson Sampling} against the traditional \textbf{Upper Confidence Bound (UCB)} algorithm as a selection policy in MCTS.
+    \item Engine design inspired by state-of-the-art engines such as \textbf{Stockfish} and \textbf{Leela Chess Zero}.
+\end{itemize}
+
+ 
+
+%------------------------------------------------
+%   TECHNICAL PROJECTS
+%------------------------------------------------
+\section{Technical Projects}
+\textbf{Rusty Raven Chess Engine} \hfill \textit{(Under Development)}
+\begin{itemize}[leftmargin=*, topsep=0.3ex, itemsep=-0.2em]
+    \item Massive Project. Projected to be around 20k lines of code
+    \item Developing a high-performance chess engine in \textbf{Rust}, inspired by the design of industry-leading engines like Stockfish.
+    \item Implemented highly efficient board representations using \textbf{BitBoards}, Piece Lists, and Magic BitBoards.
+    \item Applied low-level performance optimizations through \textbf{bit-twiddling} techniques for rapid move generation and evaluation.
+    \item Integrating advanced search algorithms including \textbf{Quienscence Search}, \textbf{Principal Variation Search}, and \textbf{Null Move Pruning}.
+    \item Currently developing a sophisticated evaluation function based on a \textbf{Deep Neural Network}.
+\end{itemize}
+\vspace{0.25cm}
+\noindent \textbf{Git Implementation in Rust} \hfill
+\begin{itemize}[leftmargin=*, topsep=0.3ex, itemsep=-0.2em]
+
+    \item Implementation of Git version control system internals from scratch in Rust
+    \item Object storage with SHA-1 hashing and zlib compression for blobs, trees, and commits
+    \item Recursive tree writing with proper file mode handling and directory traversal
+    \item Network protocol implementation for repository cloning with async operations using Tokio
+    \item Pack file parsing with variable-length encoding and object decompression
+    \item Command-line interface supporting init, cat-file, hash-object, ls-tree, write-tree, commit-tree, and clone
+\end{itemize}
+
+
+
+%------------------------------------------------
+%   SKILLS & INTERESTS
+%------------------------------------------------
+\section{Skills \& Interests}
+\begin{tabular}{@{}p{0.2\textwidth} p{0.75\textwidth}}
+    \textbf{Programming} & \textbf{Strong:} Go, Rust, Python, Java, \LaTeX \quad \textbf{Familiar:} C/C++, Assembly, Haskell \\
+    \textbf{Technologies} & AWS (ECS, S3, Lambda, SQS, SNS, CloudWatch), Docker, Terraform, CircleCI, MongoDB, ElasticSearch, Git \\
+    \textbf{Spoken Languages} & \textbf{Native Fluency:} English, Arabic \quad \textbf{Familiar:} Russian\\
+    \textbf{Interests} & Strong Chess Player (Peak Ratings: 2201 Bullet, 2011 Blitz). Active Competitive Programmer on CodeForces. \\
+\end{tabular}
+
+\end{document}
